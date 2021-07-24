@@ -17,15 +17,15 @@ setSource(
 
 ## Methods
 
-- `addFragment`  
+- **_addFragment()_**  
    adding selected fragment of Html element to collection,that BasisCore object must create up on them.parameter can be:
 
-  - `string`
+  - **_string_**  
     Valid css selector like `div`, `#userId` or `span .myClass div#data`
-  - `element`  
+  - **_element_**  
      Valid Html element of Type [Element][0]
 
-- `setOptions`  
+- **_setOptions()_**  
    Setting options for to be created BasisCore object. For more information see [IHostOptions][1]
 
 [0]: https://developer.mozilla.org/en-US/docs/Web/API/Element

@@ -11,10 +11,10 @@ export default interface IBCWrapperFactory extends IBCWrapper {
 
 ## Properties
 
-- `all`  
+- **_all_**  
    represent all instance of BasisCore object that created by [$bc][1]
 
-- `global`  
+- **_global_**  
    represent global or default BasisCore object that create by [$bc][1] indirectly
 
 [0]: IBCWrapper
