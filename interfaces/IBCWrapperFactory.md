@@ -1,5 +1,3 @@
-# IBCWrapperFactory
-
 This interface extend [IBCWrapper][0] interface.
 
 ```typescript
@@ -12,10 +10,10 @@ export default interface IBCWrapperFactory extends IBCWrapper {
 ## Properties
 
 - **_all_**  
-   represent all instance of BasisCore object that created by [$bc][1]
+   represent all instance of BasisCore object that created
 
 - **_global_**  
-   represent global or default BasisCore object that create by [$bc][1] indirectly
+   represent global or default BasisCore object that created indirectly
 
 [0]: IBCWrapper
 
