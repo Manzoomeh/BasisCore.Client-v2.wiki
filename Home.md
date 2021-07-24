@@ -2,4 +2,4 @@
 
 ![linux](img/logo.png)
 
-BasisCore is a Simple Web Programming language.
+BasisCore is a simple web programming language.

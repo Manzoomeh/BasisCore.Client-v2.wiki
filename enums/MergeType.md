@@ -7,7 +7,7 @@ export enum MergeType {
 }
 ```
 
-| Value     | Description                                                                                                                                |
-| --------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| `replace` | Replace old Data with new received Data                                                                                                    |
-| `append`  | Update old data with append received data by using `key` and `status` fields. possible action is `adding`, `editing` and `deleting` record |
+| Value     | Description                                                                                                                               |
+| --------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| `replace` | Replace old data with new received Data                                                                                                   |
+| `append`  | Update old data with apply received data by using `key` and `status` fields. possible action is `adding`, `editing` and `deleting` record |

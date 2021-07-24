@@ -29,7 +29,15 @@ export default interface IHostOptions {
 - **_sources_**  
   Key/Value pair [dictionary][2] of user defined inlineSource. for more information see [SourceData][3]
 
+- **_dbLibPath_**  
+   Url of library for query over data. BasisCore Use [alasql][4] as default.
+
+- **_repositories_**  
+   Key/Value pair [dictionary][2] of user define library url that use by BasisCore user component system. For moore information visit [User define Component][5]
+
 [0]: https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorker
 [1]: IConnectionSetting
 [2]: IDictionary
 [3]: SourceData
+[4]: https://github.com/agershun/alasql
+[5]: UserDefineComponent
