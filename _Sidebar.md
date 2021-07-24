@@ -1,2 +1,2 @@
 - [Home](home)
-- [$bc](bc/index)
+- [$bc](bc)
