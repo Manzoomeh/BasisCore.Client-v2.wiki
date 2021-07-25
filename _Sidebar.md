@@ -1,16 +1,13 @@
-[Home](home)  
-[$bc](bc)  
-Intefaces
-
-- [IBCWrapperFactory][0]
-- [IBCUtil][1]
-- [IBCWrapper][2]
-- Options
-
-  - [IHostOptions][3]
-  - [ISourceOptions][4]
-
-- [ISourceData][0]
+- [Home](home)
+- [$bc](bc)
+- Interfaces
+  - [IBCWrapperFactory][0]
+  - [IBCUtil][1]
+  - [IBCWrapper][2]
+  - Options
+    - [IHostOptions][3]
+    - [ISourceOptions][4]
+    - [ISourceData][0]
 
 [0]: IBCWrapperFactory
 [1]: IBCUtil
