@@ -12,6 +12,11 @@ export default interface IUtilWrapper {
 }
 ```
 
+## Properties
+
+- **_source_**  
+   Get an instance of [ISourceWrapper][3] object.
+
 ## Methods
 
 - **_cloneDeep()_**  
@@ -32,3 +37,4 @@ export default interface IUtilWrapper {
 [0]: https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction
 [1]: https://developer.mozilla.org/en-US/docs/Web/API/DocumentFragment
 [2]: IContext
+[3]: ISourceWrapper

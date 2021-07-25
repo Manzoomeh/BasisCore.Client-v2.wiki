@@ -7,6 +7,7 @@
   - [IBCWrapper][4]
 - Source
   - [SourceData][9]
+  - [Data][20]
   - [ISourceData][7]
   - [ISourceOptions][6]
 - Options
@@ -23,6 +24,7 @@
   - [MergeType][8]
 - Util
   - [IUtilWrapper][17]
+  - [ISourceWrapper][19]
   - [IDictionary][10]
 
 [0]: home
@@ -45,3 +47,5 @@
 [16]:[UserDefinedComponent]
 [17]:IUtilWrapper
 [18]:IContext
+[19]:ISourceWrapper
+[20]:Data
