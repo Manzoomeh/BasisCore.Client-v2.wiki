@@ -20,7 +20,7 @@
   - [WebSocketConnectionOptions][15]
 - Component
   - [UserDefinedComponent][16]
-  - [APIComponent]100
+  - [APIComponent][100]
 - Callback Argument
   - [CallbackArgument][21]
   - [RenderingCallbackArgument][22]
