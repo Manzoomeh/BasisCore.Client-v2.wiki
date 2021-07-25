@@ -1,4 +1,5 @@
 - [Home][0]
+- [IContext][18]
 - $bc
   - [$bc][1]
   - [IBCWrapperFactory][2]
@@ -21,6 +22,7 @@
 - Enum
   - [MergeType][8]
 - Util
+  - [IUtilWrapper][17]
   - [IDictionary][10]
 
 [0]: home
@@ -41,3 +43,5 @@
 [15]: WebSocketConnectionOptions
 
 [16]:[UserDefinedComponent]
+[17]:IUtilWrapper
+[18]:IContext
