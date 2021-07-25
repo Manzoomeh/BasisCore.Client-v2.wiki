@@ -22,7 +22,6 @@
   - [UserDefinedComponent][16]
   - [APIComponent]100
 - Callback Argument
-
   - [CallbackArgument][21]
   - [RenderingCallbackArgument][22]
   - [RenderedCallbackArgument][23]
@@ -30,7 +29,6 @@
   - [APIProcessedCallbackArgument][25]
   - [HtmlCallbackArgument][26]
   - [SourceCallbackArgument][27]
-
 - Enum
   - [MergeType][8]
 - Util
