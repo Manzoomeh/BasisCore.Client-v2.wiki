@@ -26,4 +26,12 @@ export default class Data {
 - **_ctor(id,data,options)_**  
   Create `Data` object.
 
+  - **_id_**  
+    Name of `data` object.
+
+  - **_data_**  
+    Data that present with new `Data` object.
+  - **_options_**  
+     object of type [ISourceOptions][6], that determine options for new `Data` object.
+
 [0]: ISourceOptions

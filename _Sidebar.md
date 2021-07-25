@@ -20,6 +20,17 @@
   - [WebSocketConnectionOptions][15]
 - Component
   - [UserDefinedComponent][16]
+  - [APIComponent]100
+- Callback Argument
+
+  - [CallbackArgument][21]
+  - [RenderingCallbackArgument][22]
+  - [RenderedCallbackArgument][23]
+  - [APIProcessingCallbackArgument][24]
+  - [APIProcessedCallbackArgument][25]
+  - [HtmlCallbackArgument][26]
+  - [SourceCallbackArgument][27]
+
 - Enum
   - [MergeType][8]
 - Util
@@ -49,3 +60,12 @@
 [18]:IContext
 [19]:ISourceWrapper
 [20]:Data
+[21]:CallbackArgument
+[22]:RenderingCallbackArgument
+[23]:RenderedCallbackArgument
+[24]:APIProcessingCallbackArgument
+[25]:APIProcessedCallbackArgument
+[26]:HtmlCallbackArgument
+[27]:[SourceCallbackArgument]
+
+[100]: APIComponent
