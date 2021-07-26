@@ -1,4 +1,4 @@
-class that use in send data to `OnProcessing` callback in BasisCore [API Component][3]. this class inherit from [CallbackArgument][0].
+Type that use in send data to `OnProcessing` callback in BasisCore [API Component][3]. this class inherit from [CallbackArgument][0].
 
 ```typescript
 export declare type APIProcessingCallbackArgument = CallbackArgument & {

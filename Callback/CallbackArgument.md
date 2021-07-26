@@ -1,4 +1,4 @@
-Base class for all object that send to callback method from rendering context. this callback define by user for BasisCore command component for manage rendering process notify of some event happen.
+Base Type for all object that send to callback method from rendering context. this callback define by user for BasisCore command component for manage rendering process notify of some event happen.
 
 ```typescript
 export declare type CallbackArgument = {

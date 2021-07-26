@@ -1,4 +1,4 @@
-class that use in send data to `OnRendering` callback in BasisCore component. this class inherit from [CallbackArgument][0].
+Type that use in send data to `OnRendering` callback in BasisCore component. this class inherit from [CallbackArgument][0].
 
 ```typescript
 export declare type RenderingCallbackArgument = CallbackArgument & {
