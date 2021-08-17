@@ -32,7 +32,7 @@ export default interface IUtilWrapper {
 - **_toNode(rowHtml)_**  
    Create [DocumentFragment][1] from `rawHtml` and return it. `rawHtml` is `string` that represent raw `html`;
 
-- **_toHTMLElement(rawXml)_**
+- **_toHTMLElement(rawXml)_**  
   Create [HTMLElement][4] from `rawXML` and return it. `rawXML` is `string` that represent raw `html` but in Well-formed `XML`. this method use [DOMParser.parseFromString()][5] with `mimetype` set to `application/xml`.
 
 - **_getComponentAsync(context,key)_**
