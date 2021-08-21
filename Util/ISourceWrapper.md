@@ -19,6 +19,7 @@ export default interface ISourceWrapper {
   ): Promise<ISource>;
 
   data(id: SourceId, data: any, options?: ISourceOptions): Data;
+  new (id: SourceId, data: any, options?: ISourceOptions): ISource;
 }
 ```
 
@@ -68,8 +69,21 @@ export default interface ISourceWrapper {
 
   - **_data_**  
     Data that present with new [Data][5] object.
+
   - **_options_**  
      object of type [ISourceOptions][6], that determine options for new [Data][5] object.
+
+- **_new(id,data,options)_**  
+   Create [ISource][0] object from input parameters
+
+  - **_id_**  
+    Name of new [ISource][0] object.
+
+  - **_data_**  
+    Data that present with new [ISource][0] object.
+
+  - **_options_**  
+     object of type [ISourceOptions][6], that determine options for new [ISource][0] object.
 
 [0]: ISource
 [1]: IContext
